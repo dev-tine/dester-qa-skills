@@ -3,12 +3,12 @@ name: dester-docs
 description: "Create client-ready documentation and visual aids for a system that had none: system overview, module map, role and permission matrix, flow diagrams, data and status diagrams, test coverage summary, and a QA summary. Uses Mermaid diagrams, tables and annotated screenshots; can export to a Doc, HTML page, slides or PDF through the tools available. Use when the user says /dester-docs, 'make documentation', 'diagram this', 'visual for the client', 'system overview', 'flowchart', or after dester-explore or dester-cases."
 metadata:
   author: Destine April
-  version: 0.1.0
+  version: 0.1.1
   license: MIT
   suite: dester
 ---
 
-# dester-docs v0.1.0
+# dester-docs v0.1.1
 
 Author: Destine April. Read `references/core-rules.md` first; those rules win.
 
@@ -34,13 +34,15 @@ Nothing is sent or shared without a yes for that exact action. Everything is a *
 
 ## Sources and honesty
 
-- Use `01_MAP.md`, `02_DERIVED_SPEC.md`, `05_TEST_CASES.md`, `04_SESSIONS/`, and evidence. If missing, offer
+- Use `01_MAP.md`, `02_DERIVED_SPEC.md`, the cases (core rules, "Where cases and
+  results live"), `04_SESSIONS/`, and evidence. If missing, offer
   `dester-explore` or `dester-cases` first.
 - Every statement keeps its confidence from the spec. In client documents show it plainly as a legend:
   **Confirmed**, **Observed** (seen working, not yet confirmed by you), **Unclear** (needs your answer). Never turn a
   Hypothesis or Observed rule into a statement of fact.
 - Unknowns go in a "Questions for you" section, not into guesses.
-- Test results: counts come from the run log; recount before writing. Never claim a check that was not run.
+- Test results: counts come from the run log; recount before writing, with the formula in core rules ("Counting":
+  Blocked is not Executed). Never claim a check that was not run.
 
 ## Visuals (Mermaid first; it renders in GitHub, most docs tools and HTML)
 

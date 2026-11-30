@@ -3,12 +3,12 @@ name: dester-lens
 description: "Review one area of a system through a chosen lens: senior QA engineer, end user per role (admin, merchant, employee...), UX and UI, accessibility, business process and flow, data accuracy (calculations, totals, reports), or negative and edge cases. Gives a focused checklist per lens, records results with evidence, and feeds findings to dester-report. Newbie-friendly: picks a sensible lens if the user is unsure. Use when the user says /dester-lens, 'review this as a user', 'check the UX', 'check accessibility', 'check the numbers', 'think like a senior QA', 'review this module', or after dester-explore."
 metadata:
   author: Destine April
-  version: 0.1.0
+  version: 0.1.1
   license: MIT
   suite: dester
 ---
 
-# dester-lens v0.1.0
+# dester-lens v0.1.1
 
 Author: Destine April. Read `references/core-rules.md` first; those rules win.
 
@@ -52,8 +52,8 @@ It follows a charter from `dester-explore` when one exists. It does not replace 
 
 1. Open `references/lenses.md`, take that lens' checklist, and select the items that fit the area (skip with a
    reason, never silently).
-2. Work through the items. For each: what you did, what you saw, evidence file, label (Pass, Bug, Blocked, Flaky,
-   Setup, Not run, Observation).
+2. Work through the items. For each: what you did, the actual value you saw, evidence file, who ran it, and a
+   result label from core rules (Pass, Bug, Flaky, Observation, Blocked, Not run, Excluded, Setup).
 3. Expected result comes from the spec (`02_DERIVED_SPEC.md`), the Discovery Pack, or the owner. If it comes only from
    what the app did, say `(observed only)`; do not call it a bug without a trusted source (use Observation).
 4. Anything odd goes in the note at once. Do not stop to investigate; note and continue.
@@ -64,7 +64,7 @@ It follows a charter from `dester-explore` when one exists. It does not replace 
 `04_SESSIONS/L<nn>_<lens>_<area>.md`:
 
 ```
-Author: <tester> | Skill: dester-lens v0.1.0 | Date: <date>
+Author: <tester> | Skill: dester-lens v0.1.1 | Date: <date>
 Status: DRAFT
 Area / Lens / Role / Time / Environment
 Covered: <checklist items done>

@@ -149,12 +149,14 @@ Steps:
 1. <one action, exact on-screen label in quotes: Click the "Save" button>
 Expected: <specific, checkable result: a message, a number, a visible state>
 Data: <fictional values, for example "QA Test Customer 01">
-Status: Not run | Pass | Bug | Blocked | Flaky
+Status: Not run | Pass | Bug | Flaky | Observation | Blocked | Excluded
+Actual: <exact text or number seen, or "-">
+Run by: <AI or the human's name>, <manual / Playwright / code read>, <date>   (or "-")
 Evidence: <path or "-">
 EOF
 
 put templates/cases-template.csv <<'EOF'
-ID,Module,Title,Priority,Category,Source,Basis,Preconditions,Steps,Expected,Data,Status
+ID,Module,Title,Priority,Category,Source,Basis,Preconditions,Steps,Expected,Data,Status,Actual,Run by,Method,Run date,Evidence
 EOF
 
 put automation/README.md <<'EOF'

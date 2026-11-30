@@ -1,6 +1,6 @@
 # Test Cases repo layout
 
-Author: Destine April | dester-init v0.1.0
+Author: Destine April | dester-init v0.1.1
 
 ```
 <product-slug>-test-cases/

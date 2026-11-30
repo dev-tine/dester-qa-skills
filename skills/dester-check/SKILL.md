@@ -3,12 +3,12 @@ name: dester-check
 description: "Turn tested cases into repeatable Playwright checks, and provide the browser helpers used by the other dester skills: a login helper where the human signs in (never the skill), and a read-only recon crawler. Creates a small checks project in the QA folder, writes one test per case with stable locators and cleanup, runs it, and records results with evidence. Use when the user says /dester-check, 'automate this', 'make a Playwright test', 'repeat these checks', 'regression pack', 'sign in helper', 'crawl the pages', or after cases passed and will be retested."
 metadata:
   author: Destine April
-  version: 0.1.1
+  version: 0.2.0
   license: MIT
   suite: dester
 ---
 
-# dester-check v0.1.1
+# dester-check v0.2.0
 
 Author: Destine April. Read `references/core-rules.md` first; those rules win.
 
@@ -61,8 +61,8 @@ without a yes.
 
 ## Step 1: Choose what to automate (ask, with defaults)
 
-Pick cases from `05_TEST_CASES.md` that are: stable, repeatable, valuable (core flows, bugs that were fixed, role
-boundaries), and do not need real email or SMS. *Default: P1 cases that Passed or are Bug, read-only first.* Show the
+Pick cases (core rules, "Where cases and results live": the cases repo first) that are: stable, repeatable,
+valuable (core flows, bugs that were fixed, role boundaries), and do not need real email or SMS. *Default: P1 cases that Passed or are Bug, read-only first.* Show the
 list and get a yes. Skip: visual judgment, one-time setups, anything touching real emails, payments or other people.
 
 ## Step 2: Write the specs (`checks/tests/<area>.spec.ts`)
@@ -100,7 +100,8 @@ Reports to `checks/report/`. Evidence for the cases goes to `evidence/` with the
 1. Run: `npx playwright test --reporter=list,html`. Quote the actual output. Never claim a result without the run.
 2. For every test map: passed -> case Status Pass with evidence path; failed -> referee (repeat, setup check) and
    label with `dester-report`; skipped -> Not run with reason; passed on retry -> Flaky.
-3. Update `05_TEST_CASES.md` and `05_TEST_CASES.csv` statuses only for tests that really ran. Recount totals.
+3. Update the case statuses (same files as Step 1) only for tests that really ran, with the actual result, `Run by:
+   AI`, method `Playwright`, the evidence path and the date (core rules, "Recording a result"). Recount totals.
 4. Write `checks/RUNS.md`: date, build or date of the system, command, counts, failures and labels.
 
 ## Step 6: Keep it repeatable

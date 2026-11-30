@@ -3,12 +3,12 @@ name: dester-report
 description: "Turn QA findings into reports: a bug report per defect (steps, expected vs actual, severity, priority, evidence, hypothesis), a bug list, and a final QA report with totals, a ship recommendation and an honest 'not tested' section. Includes a referee check that classifies every failure (bug, blocked, flaky, setup, excluded) before anything is written. Newbie-friendly. Use when the user says /dester-report, 'write the bug report', 'report this bug', 'QA summary', 'final report', 'is it ready to ship', or after testing with dester-explore, dester-cases or dester-lens."
 metadata:
   author: Destine April
-  version: 0.1.0
+  version: 0.2.0
   license: MIT
   suite: dester
 ---
 
-# dester-report v0.1.0
+# dester-report v0.2.0
 
 Author: Destine April. Read `references/core-rules.md` first; those rules win.
 
@@ -29,7 +29,8 @@ action.
 ## Step 0: Collect (ask only what is missing, with defaults)
 
 Sources, in order: the user's description, `04_SESSIONS/`, "Found while exploring" in `02_DERIVED_SPEC.md`,
-`05_TEST_CASES.md` rows with Status Bug, evidence files. Create the project folder files if missing:
+case rows with Status Bug, Flaky or Observation (core rules, "Where cases and results
+live": the cases repo first), evidence files. Create the project folder files if missing:
 
 ```
 07_BUGS/BUG-001.md ...      one file per bug (template: references/bug-template.md)
@@ -84,13 +85,16 @@ one bug at a time.
 
 ## Step 4: Final report (template: references/final-report-template.md)
 
-1. **Recount from the records**, never from memory: Planned, Executed (Pass + Bug + Blocked + Flaky), Not run.
-   Show the math. Executed must equal the parts. If it does not add up, fix the records first.
+1. **Recount from the records**, never from memory, with the formula in core rules ("Counting"):
+   Executed = Pass + Bug + Flaky + Observation; Planned = Executed + Blocked + Not run + Excluded. Blocked is not
+   Executed. Show the math. If it does not add up, fix the records first.
 2. **Verdict (draft):**
    - `Ready` (no open Critical or High, core flows pass, gaps are small and listed)
    - `Ready with conditions` (open Medium or known gaps the owner accepts, listed)
    - `Not ready` (open Critical or High, or a core flow was not tested)
    - `Cannot judge` (too much Blocked or Not run to say)
+   A Pass recorded without the actual value, who ran it and evidence (core rules, "Recording a result") is
+   counted as Not run here.
    Give the reason in two sentences. The owner decides; the report says "QA recommends".
 3. **Not tested and why** is required. Every area, role or case not run, with the reason. Honest gaps build trust.
 4. Add the risks that remain, and the questions still open for the owner.

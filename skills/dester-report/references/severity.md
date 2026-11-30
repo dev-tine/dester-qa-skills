@@ -1,6 +1,6 @@
 # Severity and priority
 
-Author: Destine April | dester-report v0.1.0
+Author: Destine April | dester-report v0.2.0
 
 **Severity** is how bad the problem is for users or the business. **Priority** is how soon to fix it. They can differ
 (a typo on the home page: Low severity, maybe high priority before a launch).

@@ -1,11 +1,11 @@
 # Bug report template
 
-Author: Destine April | dester-report v0.1.0
+Author: Destine April | dester-report v0.2.0
 
 ```
 # BUG-001: <what is wrong, where, under what condition>
 
-Author: <tester> | Skill: dester-report v0.1.0 | Date: <date>
+Author: <tester> | Skill: dester-report v0.2.0 | Date: <date>
 Status: DRAFT (waiting for human approval)
 
 Severity: Critical | High | Medium | Low   (reason: <one line>)

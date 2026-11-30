@@ -1,6 +1,6 @@
 # dester QA skills
 
-Author: Destine April | Version: 0.3.0 | License: MIT
+Author: Destine April | Version: 0.4.0 | License: MIT
 
 A suite of Claude Code skills for QA on systems with no documentation. Built for QA analysts and for vibe coders
 who build fast with AI and want to check their work without learning QA jargon.
@@ -71,7 +71,8 @@ For browser work you need Node and Google Chrome (or run `npx playwright install
 
 ## Status and limits
 
-- **v0.3.0, early.** Written and linted, but still being field tested on real systems. Expect rough edges and
+- **v0.4.0, early.** v0.4.0 tightens the honesty rules: one label list, Blocked no longer counts as executed,
+  every result records what was actually seen and by whom, and all skills read the same case files. Written and linted, but still being field tested on real systems. Expect rough edges and
   report them as issues.
 - Built for **Claude Code** (`SKILL.md` format, paths under `~/.claude/skills/`). Other agents are not tested.
 - Windows: use Git Bash or WSL and `./install.sh --copy`. Not tested.

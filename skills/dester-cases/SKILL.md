@@ -3,12 +3,12 @@ name: dester-cases
 description: "Write test cases for a module, feature or screen of any product, from a link you can open, a code repo (read only), a derived spec or exploration map, tickets or docs. One-line use: /dester-cases [module] [product] [link] [repo]. Newbie-friendly, plain language. Produces cases in five categories (happy path, positive, negative, edge, boundary) with traceability to a requirement or spec row, in Markdown and CSV ready to import into a test tool, saved per module in the product's Test Cases repo (dester-init) when there is one. Use when the user says /dester-cases, 'write test cases', 'make a test plan', 'cases for this screen', 'cases for this module', or after dester-explore or dester-modules."
 metadata:
   author: Destine April
-  version: 0.2.1
+  version: 0.2.2
   license: MIT
   suite: dester
 ---
 
-# dester-cases v0.2.1
+# dester-cases v0.2.2
 
 Author: Destine April. Read `references/core-rules.md` first; those rules win.
 
@@ -118,7 +118,9 @@ Steps:
 1. ...
 Expected: <specific, checkable result>
 Data: <fictional values>
-Status: Not run | Pass | Bug | Blocked | Flaky   (Pass only with evidence, core rules 5 and 7)
+Status: Not run | Pass | Bug | Flaky | Observation | Blocked | Excluded   (core rules, "Labels"; Pass only with evidence)
+Actual: <exact text or number seen, or "-">
+Run by: <AI or the human's name>, <manual / Playwright / code read>, <date>   (or "-")
 Evidence: <path or "-">
 ```
 
@@ -142,7 +144,7 @@ In a Test Cases repo (preferred), per module:
 
 ```
 modules/<module-slug>/cases.md       status block, coverage table, then cases grouped by category
-modules/<module-slug>/cases.csv      one row per case: ID, Module, Title, Priority, Category, Source, Basis, Preconditions, Steps, Expected, Data, Status
+modules/<module-slug>/cases.csv      one row per case: ID, Module, Title, Priority, Category, Source, Basis, Preconditions, Steps, Expected, Data, Status, Actual, Run by, Method, Run date, Evidence
 modules/<module-slug>/coverage.md    rule or requirement -> case IDs; rows with no case; cases with no source
 modules/<module-slug>/questions.md   Observed and Hypothesis expectations waiting for the owner
 ```

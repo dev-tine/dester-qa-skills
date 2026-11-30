@@ -3,12 +3,12 @@ name: dester-init
 description: "Set up a Test Cases repo for a product: one folder per module, a module index with status, a product sheet (links, environments, roles, sources of truth), case and CSV templates, and a README any QA can follow. The repo is the clean, shareable blueprint for manual and automated testing, kept apart from the messy QA project folder. Creates the folder and a local git repo only; making a remote (GitHub, Azure, GitLab) needs a yes. Use when the user says /dester-init, 'make a test cases repo', 'set up the repo for my product', 'new product', 'where do I save the cases', or before dester-modules and dester-cases on a new product."
 metadata:
   author: Destine April
-  version: 0.1.0
+  version: 0.1.1
   license: MIT
   suite: dester
 ---
 
-# dester-init v0.1.0
+# dester-init v0.1.1
 
 Author: Destine April. Part of the dester QA suite. Read `references/core-rules.md` first; those rules win.
 

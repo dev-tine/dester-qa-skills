@@ -1,11 +1,11 @@
 # Final report template
 
-Author: Destine April | dester-report v0.1.0
+Author: Destine April | dester-report v0.2.0
 
 ```
 # QA Report: <system>
 
-Author: <tester> | Skill: dester-report v0.1.0 | Date: <date>
+Author: <tester> | Skill: dester-report v0.2.0 | Date: <date>
 Status: DRAFT (waiting for human approval)
 Environment: <URL, build or date> | Access mode: <A/B/C/D> | Roles tested: <list>
 
@@ -14,8 +14,9 @@ Environment: <URL, build or date> | Access mode: <A/B/C/D> | Roles tested: <list
 QA recommendation: Ready | Ready with conditions | Not ready | Cannot judge   (owner decides)
 
 ## Totals (recounted from records)
-Planned: N | Executed: N | Pass: N | Bug: N | Blocked: N | Flaky: N | Not run: N
-Executed = Pass + Bug + Blocked + Flaky  ->  N = N + N + N + N
+Planned: N | Executed: N | Pass: N | Bug: N | Flaky: N | Observation: N | Blocked: N | Not run: N | Excluded: N
+Executed = Pass + Bug + Flaky + Observation  ->  N = N + N + N + N
+Planned  = Executed + Blocked + Not run + Excluded  ->  N = N + N + N + N
 
 ## Bugs
 | Severity | Open | Fixed |

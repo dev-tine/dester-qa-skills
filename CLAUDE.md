@@ -60,5 +60,6 @@ Never edit a skill's `references/core-rules.md` or `references/glossary.md` dire
 
 ## Status
 
-v0.2.0 is early (adds dester-init, dester-modules, one-line dester-cases). It was linted but no skill has been
+v0.4.0 is early. v0.4.0 is the foundation for `dester-verify` (the reality checker, planned): one label list,
+one result record, one counting formula, one place for cases, all in `shared/core-rules.md`. No skill has been
 field tested on a real system yet. When Destine reports what confuses or breaks in real use, fix the root cause in the skill, not just the one case.
